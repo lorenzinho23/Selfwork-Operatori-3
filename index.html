@@ -11,28 +11,20 @@
 
     <script>
       // Variabili
-      var numero1;
-      var numero2;
+      let numero1 = parseInt(prompt('Inserisci il primo numero:'));
+      let numero2 = parseInt(prompt('Inserisci il secondo numero:'));
 
-      console.log("Inserisci il primo numero:");
-      numero1 = prompt("Inserisci il primo numero:");
-      console.log("Inserisci il secondo numero:");
-      numero2 = prompt("Inserisci il secondo numero:");
-      var somma = parseFloat(numero1) + parseFloat(numero2);
-      var sottrazione = parseFloat(numero1) - parseFloat(numero2);
-      var moltiplicazione = parseFloat(numero1) * parseFloat(numero2);
-      var divisione = parseFloat(numero1) / parseFloat(numero2);
+      let somma = numero1 + numero2;
+      let sottrazione = numero1 - numero2;
+      let moltiplicazione = numero1 * numero2;
+      let divisione = numero1 / numero2;
+      let potenza = numero1 ** numero2;
+      
       console.log(
-        "Con i numeri da te scelti, i risultati delle varie operazioni sono: somma (" +
-          somma +
-          "), sottrazione (" +
-          sottrazione +
-          "), moltiplicazione (" +
-          moltiplicazione +
-          "), divisione (" +
-          divisione +
-          ")",
+        "Con i numeri da te scelti, i risultati delle varie operazioni sono: somma (" + 
+        somma + "), sottrazione (" + sottrazione + "), moltiplicazione (" + moltiplicazione + "), divisione (" + divisione + "), potenza (" + potenza + ")",
       );
     </script>
   </body>
 </html>
+
